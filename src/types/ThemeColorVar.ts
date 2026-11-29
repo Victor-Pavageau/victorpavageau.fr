@@ -7,4 +7,9 @@ export type ThemeColorVar =
   | '--color-border'
   | '--color-primary'
   | '--color-primary-hover'
+  | '--color-border-subtle'
+  | '--color-on-primary'
+  | '--color-success'
+  | '--color-warning'
+  | '--color-danger'
   | '--color-accent-2';
