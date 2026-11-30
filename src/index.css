@@ -13,34 +13,48 @@
   --font-read: 'Inter', system-ui, sans-serif;
   --font-mono: 'Space Mono', ui-monospace, monospace;
 
-  --color-bg: 241 233 223;
-  --color-bg-inverse: 24 24 24;
-  --color-surface: 250 245 238;
-  --color-text: 43 27 23;
-  --color-muted: 106 82 73;
-  --color-border: 220 205 187;
-  --color-primary: 181 65 42;
-  --color-primary-hover: 158 54 34;
-  --color-accent-2: 143 211 182;
+  --color-bg: 245 236 221;
+  --color-bg-inverse: 39 20 46;
+  --color-surface: 250 242 229;
+  --color-text: 39 27 44;
+  --color-muted: 97 79 107;
+  --color-border: 138 119 148;
+  --color-border-subtle: 197 183 188;
+  --color-primary: 78 35 84;
+  --color-primary-hover: 55 25 59;
+  --color-on-primary: 245 236 221;
+  --color-accent-2: 136 100 16;
 
-  --gradient-accent: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(217 107 43) 100%);
+  --color-success: 46 107 58;
+  --color-warning: 156 74 11;
+  --color-danger: 160 16 74;
+
+  --gradient-accent: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(184 132 24) 100%);
 }
 
 [data-theme="dark"] {
   color-scheme: dark;
 
-  --color-bg: 24 24 24;
-  --color-bg-inverse: 241 233 223;
-  --color-surface: 34 34 34;
-  --color-text: 243 238 232;
-  --color-muted: 171 171 171;
-  --color-border: 51 51 51;
-  --color-primary: 255 111 89;
-  --color-primary-hover: 255 133 115;
-  --color-accent-2: 255 177 98;
+  --color-bg: 24 20 26;
+  --color-bg-inverse: 240 229 216;
+  --color-surface: 34 28 37;
+  --color-text: 239 231 226;
+  --color-muted: 185 174 190;
+  --color-border: 116 100 124;
+  --color-border-subtle: 65 56 70;
+  --color-primary: 201 165 232;
+  --color-primary-hover: 218 193 239;
+  --color-on-primary: 24 20 26;
+  --color-accent-2: 232 184 74;
 
-  --gradient-accent: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(255 143 90) 100%);
+  --color-success: 124 196 140;
+  --color-warning: 244 160 112;
+  --color-danger: 255 143 181;
+
+  --gradient-accent: linear-gradient(135deg, rgb(var(--color-primary)) 0%, rgb(var(--color-accent-2)) 100%);
 }
+
+:focus-visible { outline: 3px solid rgb(var(--color-primary)); outline-offset: 2px; }
 
 ::view-transition-old(root),
 ::view-transition-new(root) {

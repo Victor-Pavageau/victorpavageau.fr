@@ -1,3 +1,4 @@
+import { Lottie } from 'lottie-react';
 import React from 'react';
 import { FiUser } from 'react-icons/fi';
 import { IoGitBranchOutline, IoHomeOutline, IoNewspaperOutline } from 'react-icons/io5';
@@ -16,7 +17,7 @@ const navbarItems: NavbarItem[] = [
 ];
 
 function itemClassName(isActive: boolean): string {
-  return isActive ? 'text-primary' : 'text-text hover:text-primary';
+  return isActive ? 'text-primary font-bold' : 'text-text hover:text-primary';
 }
 
 function Navbar(): React.JSX.Element {
@@ -27,11 +28,7 @@ function Navbar(): React.JSX.Element {
       <header className='fixed inset-x-0 top-0 z-30 bg-bg'>
         <div className='mx-auto select-none flex h-14 max-w-5xl items-center justify-between px-4 md:grid md:h-16 md:grid-cols-[1fr_auto_1fr] md:px-8'>
           <NavLink to={goToPath('/')} end className='shrink-0 md:justify-self-start'>
-            <img
-              src={`./assets/logo_${theme}.png`}
-              alt='Victor Pavageau logo'
-              className='h-6 w-auto md:h-8'
-            />
+            <Lottie src={`./assets/animated_logo_${theme}.json`} className='h-6 w-auto md:h-8' autoplay />
           </NavLink>
 
           <nav className='hidden items-center gap-8 md:flex'>
