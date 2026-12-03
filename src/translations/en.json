@@ -1,0 +1,18 @@
+{
+  "header": {
+    "navbar": {
+      "home": "Home",
+      "about": "About",
+      "projects": "Projects",
+      "articles": "Articles"
+    }
+  },
+  "footer": {},
+  "pages": {
+    "homepage": {},
+    "aboutpage": {},
+    "articlespage": {},
+    "projectspage": {},
+    "notfoundpage": {}
+  }
+}

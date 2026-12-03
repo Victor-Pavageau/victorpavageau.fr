@@ -1,5 +1,6 @@
 import { Lottie } from 'lottie-react';
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { FiUser } from 'react-icons/fi';
 import { IoGitBranchOutline, IoHomeOutline, IoNewspaperOutline } from 'react-icons/io5';
 import { NavLink } from 'react-router-dom';
@@ -7,13 +8,14 @@ import { ThemeContextValue } from '../helpers/ThemeHelper';
 import { useTheme } from '../hooks/useTheme';
 import { goToPath } from '../services';
 import { NavbarItem } from '../types';
+import LanguageSelector from './LanguageSelector';
 import ThemeToggle from './ThemeToggle';
 
 const navbarItems: NavbarItem[] = [
-  { path: '/', icon: IoHomeOutline, text: 'Home' },
-  { path: '/about', icon: FiUser, text: 'About' },
-  { path: '/projects', icon: IoGitBranchOutline, text: 'Projects' },
-  { path: '/articles', icon: IoNewspaperOutline, text: 'Articles' },
+  { path: '/', icon: IoHomeOutline, text: 'header.navbar.home' },
+  { path: '/about', icon: FiUser, text: 'header.navbar.about' },
+  { path: '/projects', icon: IoGitBranchOutline, text: 'header.navbar.projects' },
+  { path: '/articles', icon: IoNewspaperOutline, text: 'header.navbar.articles' },
 ];
 
 function itemClassName(isActive: boolean): string {
@@ -21,6 +23,7 @@ function itemClassName(isActive: boolean): string {
 }
 
 function Navbar(): React.JSX.Element {
+  const {t} = useTranslation();
   const { theme }: ThemeContextValue = useTheme();
 
   return (
@@ -39,13 +42,14 @@ function Navbar(): React.JSX.Element {
                 end
                 className={({ isActive }) => `text-base no-underline font-medium ${itemClassName(isActive)}`}
               >
-                {item.text}
+                {t(item.text)}
               </NavLink>
             ))}
           </nav>
 
-          <div className='md:justify-self-end'>
+          <div className='justify-self-end align-middle flex'>
             <ThemeToggle />
+            <LanguageSelector />
           </div>
         </div>
       </header>
@@ -60,7 +64,7 @@ function Navbar(): React.JSX.Element {
             className={({ isActive }) => `flex flex-col no-underline items-center gap-1 ${itemClassName(isActive)}`}
           >
             <item.icon className='text-2xl' />
-            <span>{item.text}</span>
+            <span>{t(item.text)}</span>
           </NavLink>
         ))}
       </nav>
