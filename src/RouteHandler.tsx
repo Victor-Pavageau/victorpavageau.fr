@@ -36,22 +36,20 @@ function RouteHandler(): React.JSX.Element {
             onEnter={onEnterHandler}
             nodeRef={transitionRef}
           >
-            <div className='pb-28 pt-16 md:pb-0 md:pt-20'>
-              <div className='p-2'>
-                <Routes>
-                  <Route path={goToPath('/')} element={<HomePage />} />
-                  <Route path={goToPath('/about')} element={<AboutPage />} />
-                  <Route
-                    path={goToPath('/projects')}
-                    element={<ProjectsPage />}
-                  />
-                  <Route
-                    path={goToPath('/articles')}
-                    element={<ArticlesPage />}
-                  />
-                  <Route path={goToPath('*')} element={<NotFoundPage />} />
-                </Routes>
-              </div>
+            <div className='pb-28 pt-20 px-4 md:pb-0 md:pt-40'>
+              <Routes>
+                <Route path={goToPath('/')} element={<HomePage />} />
+                <Route path={goToPath('/about')} element={<AboutPage />} />
+                <Route
+                  path={goToPath('/projects')}
+                  element={<ProjectsPage />}
+                />
+                <Route
+                  path={goToPath('/articles')}
+                  element={<ArticlesPage />}
+                />
+                <Route path={goToPath('*')} element={<NotFoundPage />} />
+              </Routes>
             </div>
           </Transition>
         </TransitionGroup>

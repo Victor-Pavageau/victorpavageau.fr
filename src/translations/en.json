@@ -9,7 +9,11 @@
   },
   "footer": {},
   "pages": {
-    "homepage": {},
+    "homepage": {
+      "welcome": "Hi there, I'm Victor 👋",
+      "job-title": "AI Tech Lead",
+      "short-introduction": "I lead AI enablement in engineering, from strategy to building and integrating an <highlight>agentic factory</highlight> that makes the SDLC faster and more reliable"
+    },
     "aboutpage": {},
     "articlespage": {},
     "projectspage": {},

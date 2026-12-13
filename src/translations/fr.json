@@ -9,7 +9,11 @@
   },
   "footer": {},
   "pages": {
-    "homepage": {},
+    "homepage": {
+      "welcome": "Bonjour, je suis Victor 👋",
+      "job-title": "AI Tech Lead",
+      "short-introduction": "Je pilote l'adoption de l'IA en ingénierie, de la stratégie à la construction et à l'intégration d'une <highlight>agentic factory</highlight> qui rend le SDLC plus rapide et plus fiable"
+    },
     "aboutpage": {},
     "articlespage": {},
     "projectspage": {},

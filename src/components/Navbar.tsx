@@ -29,18 +29,18 @@ function Navbar(): React.JSX.Element {
   return (
     <>
       <header className='fixed inset-x-0 top-0 z-30 bg-bg'>
-        <div className='mx-auto select-none flex h-14 max-w-5xl items-center justify-between px-4 md:grid md:h-16 md:grid-cols-[1fr_auto_1fr] md:px-8'>
+        <div className='mx-auto select-none flex h-14 max-w-6xl items-center justify-between px-4 md:grid md:h-16 md:grid-cols-[1fr_auto_1fr] md:px-8'>
           <NavLink to={goToPath('/')} end className='shrink-0 md:justify-self-start'>
-            <Lottie src={`./assets/animated_logo_${theme}.json`} className='h-6 w-auto md:h-8' autoplay />
+            <Lottie src={`./assets/animated_logo_${theme}.json`} className='h-6 w-auto lg:h-8' autoplay />
           </NavLink>
 
-          <nav className='hidden items-center gap-8 md:flex'>
+          <nav className='hidden items-center gap-4 lg:gap-8 md:flex'>
             {navbarItems.map((item: NavbarItem) => (
               <NavLink
                 key={item.path}
                 to={goToPath(item.path)}
                 end
-                className={({ isActive }) => `text-base no-underline font-medium ${itemClassName(isActive)}`}
+                className={({ isActive }) => `text-base no-underline ${itemClassName(isActive)}`}
               >
                 {t(item.text)}
               </NavLink>
@@ -63,7 +63,7 @@ function Navbar(): React.JSX.Element {
             end
             className={({ isActive }) => `flex flex-col no-underline items-center gap-1 ${itemClassName(isActive)}`}
           >
-            <item.icon className='text-2xl' />
+            <item.icon className='text-xl' />
             <span>{t(item.text)}</span>
           </NavLink>
         ))}
